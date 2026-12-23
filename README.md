@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ryan Hamilton
 
-<!--
-**ryanhamilton277/ryanhamilton277** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mostly backend work lately: APIs, data models, migrations, and the boring parts that keep things running.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend**
+React · Vite · TypeScript · CSS Modules
+
+**Backend**
+Node.js · Express · REST · Zod
+
+**Data & Infra**
+PostgreSQL · Prisma · Flyway · Docker Compose
+
+## Currently
+
+- Maintaining a few side projects
+- Improving my setup: neovim, tmux, zsh
+
+---
+
+*Reach out if you are working on something similar.*
